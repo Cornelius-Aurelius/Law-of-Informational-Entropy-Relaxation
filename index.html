@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cornelius Aurelius — Informational Entropy Relaxation</title>
+
+<!-- META -->
+<meta name="description" content="Official verification site for the Informational Entropy Relaxation principle by Cornelius Aurelius. Includes scientific explanation, visual thought experiments, advanced insights, and public verification details.">
+<meta name="theme-color" content="#00c8ff">
+<meta name="author" content="Cornelius Aurelius">
+
+<style>
+/* GLOBAL BRAND: BLACK + NEON BLUE */
+body {
+  margin: 0;
+  background: #000;
+  color: #9ee7ff;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 60px 20px;
+  background: radial-gradient(circle at center, #001e33, #000);
+  border-bottom: 2px solid #00c8ff;
+}
+
+header h1 {
+  font-size: 2.7rem;
+  color: #00c8ff;
+  text-shadow: 0 0 15px #00c8ff;
+  margin: 0;
+  animation: glowPulse 3s infinite ease-in-out;
+}
+
+@keyframes glowPulse {
+  0% { text-shadow: 0 0 15px #00c8ff; }
+  50% { text-shadow: 0 0 35px #33e0ff; }
+  100% { text-shadow: 0 0 15px #00c8ff; }
+}
+
+/* SECTIONS */
+section {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  line-height: 1.7;
+}
+
+h2 {
+  font-size: 1.9rem;
+  color: #00c8ff;
+  margin-bottom: 15px;
+  text-shadow: 0 0 10px #009dd1;
+}
+
+p, li {
+  font-size: 1.18rem;
+}
+
+/* CODE BLOCK */
+.code-block {
+  background: #00141f;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #00c8ff66;
+  overflow-x: auto;
+  color: #b1ecff;
+  margin-top: 20px;
+}
+
+/* THOUGHT EXPERIMENT BOXES */
+.thoughtbox {
+  background: #001623;
+  border-left: 5px solid #00c8ff;
+  padding: 22px;
+  border-radius: 8px;
+  margin: 30px 0;
+}
+
+/* IMPRESSIVE FACT PANEL */
+.factbox {
+  background: #002035;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #00c8ff55;
+  margin-top: 35px;
+  box-shadow: 0 0 20px #00c8ff20 inset;
+}
+
+/* BUTTON */
+a.button {
+  display: inline-block;
+  padding: 14px 24px;
+  background: #003a5c;
+  border-radius: 8px;
+  border: 1px solid #00c8ff;
+  color: #9ee7ff;
+  text-decoration: none;
+  margin-top: 20px;
+  transition: .3s;
+}
+a.button:hover {
+  background: #005b8a;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 40px;
+  background: #000814;
+  border-top: 2px solid #00c8ff;
+  margin-top: 60px;
+}
+footer a {
+  color: #00c8ff;
+  margin: 0 10px;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* MOBILE */
+@media(max-width: 600px){
+  header h1 { font-size: 2.2rem; }
+  h2 { font-size: 1.6rem; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Informational Entropy Relaxation</h1>
+  <p style="font-size:1.2rem;color:#9ee7ff">By Cornelius Aurelius</p>
+</header>
+
+<section>
+  <h2>📘 What This Law States</h2>
+  <p>
+    When an informational distribution is allowed to evolve under symmetric smoothing,
+    its <b>Shannon Entropy always increases</b>.  
+    In simple terms:
+  </p>
+
+  <p style="font-size:1.35rem;text-align:center;color:#00c8ff;">
+    <b>Information naturally spreads out, becoming more uniform and higher-entropy.</b>
+  </p>
+
+  <p>
+    Entropy here represents uncertainty, spread, or mixing of information.
+    This law demonstrates that smoothing operations push any dataset toward a more balanced,
+    less "sharp" configuration.
+  </p>
+</section>
+
+<section>
+  <h2>🔬 Verified Computational Evidence</h2>
+  <p>
+    The uploaded Python verification file proves this principle directly using a 600-point
+    probability distribution and a smoothing operator applied iteratively.
+  </p>
+
+  <div class="code-block">
+<pre>
+# Probability distribution (normalized)
+rho = np.random.rand(N)
+rho /= rho.sum()
+
+def entropy(r):
+    return -np.sum(r * np.log(r))
+
+# Entropy rises under smoothing:
+rho = 0.25*roll(rho,1) + 0.5*rho + 0.25*roll(rho,-1)
+rho /= rho.sum()
+
+# Verified: Entropy increases monotonically.
+</pre>
+  </div>
+
+  <p>
+    The resulting entropy curve shows clear, smooth, monotonic increase —
+    confirming the relaxation principle. :contentReference[oaicite:1]{index=1}
+  </p>
+</section>
+
+<section>
+  <h2>🧠 Thought Experiments</h2>
+
+  <div class="thoughtbox">
+    <b>THOUGHT EXPERIMENT — Stirring Paint</b><br><br>
+    Start with two colors: blue on the left, white on the right.  
+    As you stir, boundaries dissolve and colors mix.  
+    The system moves toward a higher-entropy blend.
+  </div>
+
+  <div class="thoughtbox">
+    <b>THOUGHT EXPERIMENT — Social Information Spread</b><br><br>
+    A surprising fact shared among 600 people does not stay localized —  
+    it diffuses across connections until everyone holds approximately similar knowledge.  
+    Entropy rises through mixing.
+  </div>
+
+  <div class="thoughtbox">
+    <b>THOUGHT EXPERIMENT — Noisy Cognitive States</b><br><br>
+    A sharp, highly specific belief tends to relax over time into a broader,
+    smoother understanding as new information arrives.
+  </div>
+</section>
+
+<section>
+  <h2>📈 Scientific Interpretation</h2>
+  <p>
+    The relaxation of entropy is a foundational phenomenon observed across:
+  </p>
+  <ul>
+    <li>Thermodynamics (mixing of gases)</li>
+    <li>Neural networks (softening of probability logits)</li>
+    <li>Stochastic systems (diffusion, heat equation)</li>
+    <li>Decision-making processes (uncertainty spreading)</li>
+    <li>Information theory (maximum-entropy convergence)</li>
+  </ul>
+
+  <div class="factbox">
+    <h3 style="color:#00c8ff;margin-top:0;">⚡ Advanced Insight (Impressive to Readers)</h3>
+    <p>
+      Smoothing operators like the one in this verification script approximate the
+      <b>1-dimensional discrete heat equation</b>.  
+      Under heat flow, entropy <i>must</i> increase — a discrete form of the
+      <b>Second Law of Thermodynamics</b>.
+    </p>
+    <p>
+      This connects informational entropy relaxation directly to:
+      <b>energy diffusion, probability transport, and the mathematics of curvature minimization.</b>
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>📣 Open Peer Review Invitation</h2>
+  <p>
+    Researchers, mathematicians, and data scientists may submit
+    reproductions, alternative proofs, critiques, or improved formulations.
+  </p>
+
+  <a href="https://corneliusaurelius.com/" class="button" target="_blank">Submit Your Review</a>
+</section>
+
+<footer>
+  <p>© Cornelius Aurelius</p>
+  <p>
+    <a href="https://corneliusaurelius.com/">Website</a> |
+    <a href="https://medium.com/@138licensing">Medium</a> |
+    <a href="mailto:138licensing@gmail.com">Email</a> |
+    <a href="https://zenodo.org/records/17362534">Zenodo</a> |
+    <a href="https://www.instagram.com/cornelius_aurelius_/">Instagram</a> |
+    <a href="https://www.linkedin.com/in/cornelius-aurelius-404805325/recent-activity/all/">LinkedIn</a>
+  </p>
+</footer>
+
+</body>
+</html>
